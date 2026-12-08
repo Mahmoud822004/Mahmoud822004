@@ -93,10 +93,6 @@ Flutter Web App  ──REST──▶  Spring Boot API  ──▶  PostgreSQL
 
 ---
 
-## 💼 Experience
-
-**IT Intern, Al-Mansour Automotive Company.** Worked with the Financial Accounting team on SAP-related tasks and support.
-
 ## 🎓 Education
 
 **B.Sc. Computer Science & Artificial Intelligence (Software Engineering)**, Cairo University, 2022–2026
