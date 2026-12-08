@@ -49,6 +49,22 @@ I build REST APIs and backend systems with **Java / Spring Boot**, **Node.js / N
 
 ---
 
+## 🎓 Graduation Project: [Expensia](https://github.com/Expensia-Project)
+
+**An AI-powered personal finance tracker.** Users log expenses by typing plain sentences or by **speaking**, and Expensia categorizes them automatically, tracks budgets and savings goals, and gives spending forecasts and personalized recommendations.
+
+```
+Flutter Web App  ──REST──▶  Spring Boot API  ──▶  PostgreSQL
+                                   │
+                                   └──▶  FastAPI AI Service (NLP · Speech-to-Text · ML)
+```
+
+| Component | Highlights | Stack |
+|---|---|---|
+| [**expensia-backend**](https://github.com/Expensia-Project/expensia-backend) | JWT auth, expenses and income (with recurring entries), budgets, savings goals, reports with PDF export, notifications, AI relay, Swagger docs | Java 17 · Spring Boot · Spring Security · PostgreSQL · Docker |
+| [**expensia-ai**](https://github.com/Expensia-Project/expensia-ai) | Natural-language expense parsing, voice-to-expense, automatic categorization, spending-pattern detection, forecasting, recommendations | Python · FastAPI · spaCy · Whisper · scikit-learn |
+| [**expensia-app**](https://github.com/Expensia-Project/expensia-app) | Dashboard with charts, AI-assisted and voice expense entry, budgets, goals, reports | Flutter · Provider · fl_chart |
+
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
